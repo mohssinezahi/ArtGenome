@@ -1,0 +1,357 @@
+{
+  "status": "completed",
+  "model": {
+    "model": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "dimensions": 512,
+    "manifest_sha256": "c03973baf18ef9d3788ae5ea7a423db8aff79456534469a27ad7424b53ed94c9",
+    "count": 600,
+    "created_utc": "2026-12-21T21:45:24.230024+00:00",
+    "distance": "cosine",
+    "preprocessing": "CLIP resize / center crop / normalization",
+    "training": "Pretrained CLIP; no training or artist classifier fitted on this corpus."
+  },
+  "protocol": "12 fixed catalogue images: 4% border crop, brightness 0.85, JPEG quality 82. Source images remain in the index.",
+  "scope": "Known-source recovery / integration check only. No attribution accuracy or generalization claim.",
+  "trials": [
+    {
+      "object_id": 185835,
+      "top_ids": [
+        185835,
+        246991,
+        247105,
+        248008,
+        248141
+      ],
+      "source_rank": 1,
+      "seconds": 6.586
+    },
+    {
+      "object_id": 209260,
+      "top_ids": [
+        209260,
+        195030,
+        195032,
+        195033,
+        195025
+      ],
+      "source_rank": 1,
+      "seconds": 0.073
+    },
+    {
+      "object_id": 312558,
+      "top_ids": [
+        312558,
+        313251,
+        313780,
+        313385,
+        313666
+      ],
+      "source_rank": 1,
+      "seconds": 0.066
+    },
+    {
+      "object_id": 316602,
+      "top_ids": [
+        316602,
+        318229,
+        317818,
+        248316,
+        317746
+      ],
+      "source_rank": 1,
+      "seconds": 0.077
+    },
+    {
+      "object_id": 317768,
+      "top_ids": [
+        317768,
+        317818,
+        317535,
+        209260,
+        317508
+      ],
+      "source_rank": 1,
+      "seconds": 0.07
+    },
+    {
+      "object_id": 334789,
+      "top_ids": [
+        334789,
+        360647,
+        334873,
+        334790,
+        360371
+      ],
+      "source_rank": 1,
+      "seconds": 0.064
+    },
+    {
+      "object_id": 338746,
+      "top_ids": [
+        338746,
+        334878,
+        339281,
+        334985,
+        338864
+      ],
+      "source_rank": 1,
+      "seconds": 0.069
+    },
+    {
+      "object_id": 347672,
+      "top_ids": [
+        347672,
+        339082,
+        334712,
+        334803,
+        189712
+      ],
+      "source_rank": 1,
+      "seconds": 0.079
+    },
+    {
+      "object_id": 360158,
+      "top_ids": [
+        360158,
+        345466,
+        338624,
+        360626,
+        360355
+      ],
+      "source_rank": 1,
+      "seconds": 0.064
+    },
+    {
+      "object_id": 360818,
+      "top_ids": [
+        360818,
+        360819,
+        360808,
+        338499,
+        334692
+      ],
+      "source_rank": 1,
+      "seconds": 0.064
+    },
+    {
+      "object_id": 436404,
+      "top_ids": [
+        436404,
+        436618,
+        436248,
+        436179,
+        436669
+      ],
+      "source_rank": 1,
+      "seconds": 0.08
+    },
+    {
+      "object_id": 436643,
+      "top_ids": [
+        436643,
+        436603,
+        436571,
+        348385,
+        436495
+      ],
+      "source_rank": 1,
+      "seconds": 0.064
+    }
+  ],
+  "top1_recovery": 1.0,
+  "top5_recovery": 1.0,
+  "anonymous_case": {
+    "query": {
+      "object_id": 185942,
+      "title": "Venus Rising from the Sea",
+      "artist": null,
+      "artist_prefix": null,
+      "artist_role": null,
+      "category": "Sculpture",
+      "culture": null,
+      "object_date": "19th century",
+      "date_begin": 1800,
+      "date_end": 1899,
+      "medium": "Disc: ivory; box: tortoiseshell",
+      "dimensions": "Diameter: 3 1/2 in. (8.9 cm)",
+      "department": "European Sculpture and Decorative Arts",
+      "credit_line": "Bequest of Stephen Whitney Phoenix, 1881",
+      "source_url": "https://www.metmuseum.org/art/collection/search/185942",
+      "image_license": "CC0",
+      "unidentified_artist": true
+    },
+    "matches": [
+      {
+        "object_id": 189712,
+        "title": "Door panel from the \"Cabinet Turc\" of Comte d'Artois at Versailles",
+        "artist": "Jean -Siméon Rousseau de la Rottière",
+        "artist_prefix": "Attributed to",
+        "artist_role": "Artist",
+        "category": "Paintings",
+        "culture": null,
+        "object_date": "1781",
+        "date_begin": 1781,
+        "date_end": 1781,
+        "medium": "Oil on oak",
+        "dimensions": "Overall (confirmed): 37 1/8 × 28 7/8 × 1 3/8 in. (94.3 × 73.3 × 3.5 cm); Overall (painted surface): 32 × 23 1/2 in. (81.3 × 59.7 cm)",
+        "department": "European Sculpture and Decorative Arts",
+        "credit_line": "Gift of J. Pierpont Morgan, 1906",
+        "source_url": "https://www.metmuseum.org/art/collection/search/189712",
+        "image_license": "CC0",
+        "unidentified_artist": false,
+        "score": 0.760244,
+        "catalog_facts": [
+          "Les intervalles de datation du catalogue ne se recoupent pas."
+        ]
+      },
+      {
+        "object_id": 209261,
+        "title": "Rape of Proserpine",
+        "artist": "Pinturicchio",
+        "artist_prefix": null,
+        "artist_role": "Artist",
+        "category": "Paintings",
+        "culture": null,
+        "object_date": "ca. 1509",
+        "date_begin": 1504,
+        "date_end": 1514,
+        "medium": "Fresco, transferred to canvas and attached to wood panels",
+        "dimensions": "Overall: 31 × 31 3/4 in. (78.7 × 80.6 cm)",
+        "department": "European Sculpture and Decorative Arts",
+        "credit_line": "Rogers Fund, 1914",
+        "source_url": "https://www.metmuseum.org/art/collection/search/209261",
+        "image_license": "CC0",
+        "unidentified_artist": false,
+        "score": 0.755812,
+        "catalog_facts": [
+          "Les intervalles de datation du catalogue ne se recoupent pas."
+        ]
+      },
+      {
+        "object_id": 347672,
+        "title": "A panel of ornament with a woman holding a vase in centre",
+        "artist": "Master of the Die",
+        "artist_prefix": null,
+        "artist_role": "Artist",
+        "category": "Prints",
+        "culture": null,
+        "object_date": "1532",
+        "date_begin": 1532,
+        "date_end": 1532,
+        "medium": "Engraving",
+        "dimensions": "22.5 x 15.3 cm (including text), 20 x 15.5 cm (image only)",
+        "department": "Drawings and Prints",
+        "credit_line": "Harris Brisbane Dick Fund, 1953",
+        "source_url": "https://www.metmuseum.org/art/collection/search/347672",
+        "image_license": "CC0",
+        "unidentified_artist": false,
+        "score": 0.753943,
+        "catalog_facts": [
+          "Les intervalles de datation du catalogue ne se recoupent pas."
+        ]
+      },
+      {
+        "object_id": 334211,
+        "title": "Study for the decoration of the ceiling of the Opéra Comique",
+        "artist": "Thomas Couture",
+        "artist_prefix": null,
+        "artist_role": "Artist",
+        "category": "Drawings",
+        "culture": null,
+        "object_date": "ca. 1857",
+        "date_begin": 1852,
+        "date_end": 1862,
+        "medium": "Black chalk on blue paper mounted on cardboard",
+        "dimensions": "Sheet with canted corners: 17 3/16 x 17 3/16 in. (43.7 x 43.7 cm)",
+        "department": "Drawings and Prints",
+        "credit_line": "Rogers Fund, 1960",
+        "source_url": "https://www.metmuseum.org/art/collection/search/334211",
+        "image_license": "CC0",
+        "unidentified_artist": false,
+        "score": 0.753559,
+        "catalog_facts": [
+          "Les intervalles de datation du catalogue se recoupent."
+        ]
+      },
+      {
+        "object_id": 189555,
+        "title": "Amorini at play (one of a pair)",
+        "artist": "Piat Joseph Sauvage",
+        "artist_prefix": "Manner of",
+        "artist_role": "Artist",
+        "category": "Paintings",
+        "culture": null,
+        "object_date": "1770–90",
+        "date_begin": 1770,
+        "date_end": 1790,
+        "medium": "Oil on canvas",
+        "dimensions": "Overall: 21 3/4 × 33 7/8 in. (55.2 × 86 cm)",
+        "department": "European Sculpture and Decorative Arts",
+        "credit_line": "Gift of J. Pierpont Morgan, 1906",
+        "source_url": "https://www.metmuseum.org/art/collection/search/189555",
+        "image_license": "CC0",
+        "unidentified_artist": false,
+        "score": 0.733287,
+        "catalog_facts": [
+          "Les intervalles de datation du catalogue ne se recoupent pas."
+        ]
+      },
+      {
+        "object_id": 209277,
+        "title": "Galatea (?)",
+        "artist": "Pinturicchio",
+        "artist_prefix": null,
+        "artist_role": "Artist",
+        "category": "Paintings",
+        "culture": null,
+        "object_date": "ca. 1509",
+        "date_begin": 1504,
+        "date_end": 1514,
+        "medium": "Fresco, transferred to canvas and attached to wood panels",
+        "dimensions": "Overall: 24 7/8 × 39 3/8 in. (63.2 × 100 cm)",
+        "department": "European Sculpture and Decorative Arts",
+        "credit_line": "Rogers Fund, 1914",
+        "source_url": "https://www.metmuseum.org/art/collection/search/209277",
+        "image_license": "CC0",
+        "unidentified_artist": false,
+        "score": 0.730502,
+        "catalog_facts": [
+          "Les intervalles de datation du catalogue ne se recoupent pas."
+        ]
+      }
+    ],
+    "searched_count": 480,
+    "model": "openai/clip-vit-base-patch32",
+    "index_created_utc": "2026-12-21T21:45:24.230024+00:00",
+    "artist_references": [
+      {
+        "name": "Pinturicchio",
+        "count": 2
+      },
+      {
+        "name": "Jean -Siméon Rousseau de la Rottière",
+        "count": 1
+      },
+      {
+        "name": "Master of the Die",
+        "count": 1
+      },
+      {
+        "name": "Thomas Couture",
+        "count": 1
+      },
+      {
+        "name": "Piat Joseph Sauvage",
+        "count": 1
+      }
+    ],
+    "interpretation": "Le score cosinus mesure une proximité visuelle CLIP, pas une probabilité d’auteur. Les noms cités appartiennent aux références, pas à l’œuvre étudiée.",
+    "limitations": [
+      "600 œuvres provenant d’un seul musée : couverture limitée.",
+      "Ressemblances possibles de sujet, composition ou couleur ; pas de preuve de provenance.",
+      "Recadrage central du modèle : les bords et détails fins peuvent être perdus.",
+      "Aucun auteur prédit ; expertise et sources documentaires nécessaires."
+    ]
+  }
+}

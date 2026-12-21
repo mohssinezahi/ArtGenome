@@ -1,0 +1,6 @@
+# Install the existing requirements.lock first; CPU torch can use the official CPU index.
+torch>=2.6,<3
+transformers>=4.53,<5
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx>=0.28,<1

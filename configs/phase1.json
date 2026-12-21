@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "per_category": 150,
+  "candidate_limit": 2000,
+  "page_size": 500,
+  "request_interval_seconds": 1.0,
+  "timeout_seconds": 30,
+  "retries": 3,
+  "max_image_bytes": 20000000,
+  "min_image_side": 64,
+  "categories": [
+    {"name": "Paintings", "medium": "Paintings", "classification_roots": ["Paintings"]},
+    {"name": "Drawings", "medium": "Drawings", "classification_roots": ["Drawings"]},
+    {"name": "Prints", "medium": "Prints", "classification_roots": ["Prints"]},
+    {
+      "name": "Sculpture", "medium": "Sculpture",
+      "classification_roots": [
+        "Sculpture", "Stone Sculpture", "Stone-Sculpture", "Wood-Sculpture",
+        "Metal-Sculpture", "Ceramics-Sculpture", "Basketry-Sculpture", "Bark-Sculpture"
+      ]
+    }
+  ]
+}
